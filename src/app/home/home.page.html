@@ -1,6 +1,39 @@
-<ion-content [fullscreen]="true">
+<ion-content [fullscreen]="true" >
 
-    <ion-button color="secondary">Teste</ion-button>
+
     
+    <ion-button color="dark" size="large" (click)="mensagem()">
+        <ion-icon name="logo-xbox"></ion-icon>
+    </ion-button>
     
+    <ion-button id="personalizado"(click)="mensagemNeymar()">Neymar</ion-button>
+    
+    <ion-datetime></ion-datetime>
+
+    <ion-row>
+        <ion-col size="4">
+            <ion-card>
+                <ion-card-content>
+                    <ion-segment value="perfil">
+                        <ion-segment-button value="perfil">
+                            <ion-label>perfil</ion-label>
+                        </ion-segment-button>
+                        <ion-segment-button value="config">
+                            <ion-label>config</ion-label>
+                        </ion-segment-button>
+                        <ion-segment-button value="gazes">
+                            <ion-label>gazes</ion-label>
+                        </ion-segment-button>
+                        <ion-segment-button value="gazezinho">
+                            <ion-label>gazezinho</ion-label>
+                        </ion-segment-button>
+                    </ion-segment>
+                </ion-card-content>
+            </ion-card>
+        </ion-col>
+    </ion-row>
+    
+
+
+
 </ion-content>
